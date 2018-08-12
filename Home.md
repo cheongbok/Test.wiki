@@ -14,7 +14,7 @@ GitHub를 이용한 협업 연습 저장소의 위키입니다!
 ### 용어 목록
 * 용어1
 * 용어2
- * 용어 2-1
+    * 용어 2-1
 # 문서 링크
 [Test1](https://github.com/wizplan/git_test/wiki/Test1)
 [테스트링크](https://github.com/wizplan/git_test)
